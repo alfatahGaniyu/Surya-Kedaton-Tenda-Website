@@ -1,0 +1,263 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Surya Kedaton Tenda</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f8f8f5;
+  color: #333;
+}
+
+header {
+  background: #164b38;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+nav {
+  background: #103b2c;
+  padding: 14px;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 8px;
+  font-size: 14px;
+}
+
+.hero {
+  min-height: 380px;
+  background: linear-gradient(#0007,#0007),
+  url('https://images.unsplash.com/photo-1519741497674-611481863552?w=1200');
+  background-size: cover;
+  background-position: center;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 30px;
+}
+
+.hero h2 {
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+.btn {
+  display: inline-block;
+  background: #d6a84f;
+  color: #222;
+  padding: 12px 22px;
+  margin-top: 18px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+section {
+  padding: 45px 20px;
+  text-align: center;
+}
+
+section h2 {
+  color: #164b38;
+  margin-bottom: 25px;
+}
+
+.container {
+  max-width: 1000px;
+  margin: auto;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 3px 10px #0001;
+  padding-bottom: 20px;
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.card h3 {
+  color: #164b38;
+  margin: 15px;
+}
+
+.card p {
+  padding: 0 15px;
+  line-height: 1.6;
+}
+
+.gallery img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.about {
+  background: #eaf0eb;
+  line-height: 1.8;
+}
+
+.contact {
+  background: #164b38;
+  color: white;
+}
+
+.contact h2 {
+  color: white;
+}
+
+footer {
+  background: #103b2c;
+  color: white;
+  text-align: center;
+  padding: 18px;
+  font-size: 13px;
+}
+
+@media(max-width:600px) {
+  nav a {
+    display: inline-block;
+    margin: 7px;
+  }
+
+  .hero h2 {
+    font-size: 25px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>SURYA KEDATON TENDA</h1>
+  <p>Sewa Tenda dan Perlengkapan Pesta</p>
+</header>
+
+<nav>
+  <a href="#beranda">Beranda</a>
+  <a href="#paket">Paket</a>
+  <a href="#lengkap">Paket Lengkap</a>
+  <a href="#galeri">Galeri</a>
+  <a href="#kontak">Kontak</a>
+</nav>
+
+<div class="hero" id="beranda">
+  <h2>Wujudkan Pesta Impian Anda</h2>
+  <p>Solusi kebutuhan tenda dan perlengkapan acara terbaik.</p>
+  <a class="btn" href="#paket">Lihat Paket Kami</a>
+</div>
+
+<section id="paket">
+  <div class="container">
+    <h2>Paket Pernikahan</h2>
+
+    <div class="cards">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=600" alt="Pernikahan">
+        <h3>Paket Pernikahan</h3>
+        <p>Paket perlengkapan acara pernikahan dengan dekorasi menarik.</p>
+        <a class="btn" href="#kontak">Pesan Sekarang</a>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?w=600" alt="Dekorasi">
+        <h3>Paket Dekorasi</h3>
+        <p>Hiasan dan dekorasi untuk membuat acara lebih berkesan.</p>
+        <a class="btn" href="#kontak">Pesan Sekarang</a>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1507504031003-b417219a0fde?w=600" alt="Tenda">
+        <h3>Paket Tenda</h3>
+        <p>Penyewaan tenda untuk berbagai kebutuhan acara.</p>
+        <a class="btn" href="#kontak">Pesan Sekarang</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="lengkap" class="about">
+  <div class="container">
+    <h2>Paket Lengkap</h2>
+    <div class="cards">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=600" alt="Paket lengkap">
+        <h3>Paket Pernikahan Lengkap</h3>
+        <p>Tenda, dekorasi, kursi, meja dan perlengkapan pesta dalam satu paket.</p>
+        <a class="btn" href="#kontak">Hubungi Kami</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="galeri">
+  <div class="container">
+    <h2>Galeri Kami</h2>
+    <div class="cards gallery">
+      <img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=600" alt="Galeri 1">
+      <img src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?w=600" alt="Galeri 2">
+      <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=600" alt="Galeri 3">
+    </div>
+  </div>
+</section>
+
+<section class="about">
+  <div class="container">
+    <h2>Tentang Kami</h2>
+    <p>
+      Surya Kedaton Tenda menyediakan layanan penyewaan
+      tenda, dekorasi, dan perlengkapan pesta untuk membantu
+      mewujudkan acara yang nyaman dan berkesan.
+    </p>
+  </div>
+</section>
+
+<section id="kontak" class="contact">
+  <div class="container">
+    <h2>Hubungi Kami</h2>
+    <p>Ingin memesan perlengkapan pesta?</p>
+    <p>Kami siap membantu kebutuhan acara Anda.</p>
+    <a class="btn" href="https://wa.me/?text=Halo%20Surya%20Kedaton%20Tenda%2C%20saya%20ingin%20bertanya%20tentang%20paket%20pernikahan.">
+      Pesan Melalui WhatsApp
+    </a>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Surya Kedaton Tenda. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
